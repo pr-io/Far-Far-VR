@@ -9,8 +9,8 @@ namespace FarFarWestVR;
 internal static class RuntimePatch
 {
     internal const string PatchFile = "backend.ffvrdelta";
-    internal const string PatchHash = "BACC64D331D034C58D7243A7E5584464431BDC5F3313F9F250395E1145BC6100";
-    internal const int TargetSize = 15816192;
+    internal const string PatchHash = "0A398278B826B524563E79C4E2738C93C82897586B7B208652F7B8BB6DDB3AAA";
+    internal const int TargetSize = 15817216;
     private static readonly Dictionary<string, string> Required = new(StringComparer.OrdinalIgnoreCase)
     {
         ["UEVRBackend.dll"] = Setup.CurrentBackendHash,

@@ -15,7 +15,7 @@ internal sealed class Setup
     public bool CloseAfterLaunch { get; set; } = false;
     public const string ShippingRelative = @"FarFarWest\Binaries\Win64\FarFarWest-Win64-Shipping.exe";
     internal static bool UsePreviewPreferences { get; set; }
-    internal const string CurrentBackendHash = "74A1AF0EAB3215DEF7CC08D6C492E75A7DFE4FA2E41EBAA276818D3C9E8D0493";
+    internal const string CurrentBackendHash = "F2CECCDC3EBE86F345A9324C42D30A68D5675AE11A7BE1CD067F581D20FAE4B5";
     internal const string BaseBackendHash = "FEFF6417359F6E36ABAC6577598A86B96D485A023A850F8614043AA0A508C8CB";
     internal static readonly string[] CompatibleBackendHashes = new[]
     {
